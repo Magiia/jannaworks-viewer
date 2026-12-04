@@ -59,7 +59,7 @@ if(new URLSearchParams(location.search).has("embed"))document.body.classList.add
 const P=[["OrangeTubeCoral", "img", "Orange Tube Coral", 4030], ["PurpleFingerCoral", "img", "Purple Finger Coral", 4338], ["YellowTubeCoral", "img", "Yellow Tube Coral", 3532], ["TealTableCoral", "img", "Teal Table Coral", 2070], ["TallGreenKelp", "img", "Tall Green Kelp", 2104], ["PinkAnemoneRock", "img", "Pink Anemone Rock", 5682], ["MossyRockPile", "img", "Mossy Rock Pile", 5138], ["StoneKingHead", "img", "Stone King Head", 5452], ["OpenTreasureChest", "img", "Open Treasure Chest", 5468], ["GiantClamPearl", "img", "Giant Clam Pearl", 2186], ["ShipCannon", "img", "Ship Cannon", 2160], ["OceanPirateWreck", "img", "Pirate Wreck", 10536], ["OceanVikingLongship", "img", "Viking Longship", 6068], ["SeaRowboat", "img", "Sea Rowboat", 3100], ["OceanLogRaft", "img", "Log Raft", 6160]];const N=P.map(x=>x[0]);const D=P.map(x=>x[1]);
 const M=[["Original", "#8a5a2b"], ["Gold", "#e0a800"], ["Diamond", "#4aa8ff"], ["Radioactive", "#2fd12f"], ["Red", "#e53030"], ["Rainbow", "conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)"]];
 const nice=s=>s.replace(/([a-z])([A-Z])/g,"$1 $2");
-let ai=N.indexOf("OceanPirateWreck");if(ai<0)ai=0;let mi=0,front="a";
+let ai=N.indexOf("TallGreenKelp");if(ai<0)ai=0;let mi=0,front="a";
 const rt=document.getElementById("rtrack"),mu=document.getElementById("muts");
 N.forEach((n,i)=>{const b=document.createElement("button");b.className="rt";b.title=P[i][2]||nice(n);b.innerHTML=`<img data-src="${D[i]}/t/${n}.webp" alt="">`;b.onclick=()=>go(i);rt.appendChild(b)});
 M.forEach(([m,c],i)=>{const b=document.createElement("button");b.className="chip";b.innerHTML=`<i style="background:${c}"></i>${m}`;b.onclick=()=>{mi=i;show()};mu.appendChild(b)});
