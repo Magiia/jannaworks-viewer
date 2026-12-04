@@ -59,7 +59,7 @@ if(new URLSearchParams(location.search).has("embed"))document.body.classList.add
 const P=[["GrovePalm", "img", "Palm Tree", 3394], ["GroveOak", "img", "Oak Tree", 6457], ["GrovePine", "img", "Pine Tree", 2670], ["GroveBlossom", "img", "Blossom Tree", 3534], ["GroveBoulder", "img", "Boulder", 2106], ["GroveMossRock", "img", "Mossy Rock", 2936], ["GroveCrystal", "img", "Crystal", 1226], ["GroveTulips", "img", "Tulips", 2538], ["GroveShroom", "img", "Red Mushroom", 3390], ["GroveBush", "img", "Bush", 2998], ["GroveGrass", "img", "Grass Tuft", 1689], ["GroveStump", "img", "Tree Stump", 3433], ["GroveLog", "img", "Log", 2404], ["GroveBranch", "img", "Branch", 2954], ["GrassCliff", "img", "Grass Cliff", 2048]];const N=P.map(x=>x[0]);const D=P.map(x=>x[1]);
 const M=[["Original", "#8a5a2b"], ["Gold", "#e0a800"], ["Diamond", "#4aa8ff"], ["Radioactive", "#2fd12f"], ["Red", "#e53030"], ["Rainbow", "conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)"]];
 const nice=s=>s.replace(/([a-z])([A-Z])/g,"$1 $2");
-let ai=N.indexOf("GroveOak");if(ai<0)ai=0;let mi=0,front="a";
+let ai=N.indexOf("GroveTulips");if(ai<0)ai=0;let mi=0,front="a";
 const rt=document.getElementById("rtrack"),mu=document.getElementById("muts");
 N.forEach((n,i)=>{const b=document.createElement("button");b.className="rt";b.title=P[i][2]||nice(n);b.innerHTML=`<img data-src="${D[i]}/t/${n}.webp" alt="">`;b.onclick=()=>go(i);rt.appendChild(b)});
 M.forEach(([m,c],i)=>{const b=document.createElement("button");b.className="chip";b.innerHTML=`<i style="background:${c}"></i>${m}`;b.onclick=()=>{mi=i;show()};mu.appendChild(b)});
