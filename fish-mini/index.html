@@ -59,7 +59,7 @@ if(new URLSearchParams(location.search).has("embed"))document.body.classList.add
 const P=[["RoyalGramma", "img", "Royal Gramma", 2172], ["Thresher", "img", "Thresher Shark", 1013], ["CleanerShrimp", "img", "Cleaner Shrimp", 4446], ["Opah", "img", "Opah", 2475], ["Batfish", "img", "Red-Lipped Batfish", 1862], ["SpermWhale", "img", "Sperm Whale", 1684], ["Stormray", "img", "Storm Ray", 1714], ["MagmaWhale", "img", "Magma Whale", 6389], ["Seascorpion", "img", "Sea Scorpion", 5437], ["GoblinShark", "img", "Goblin Shark", 1997], ["RingOctopus", "img", "Blue-Ringed Octopus", 2486], ["MarineIguana", "img", "Marine Iguana", 5969], ["SeaRobin", "img", "Sea Robin", 2038], ["Wobbegong", "img", "Wobbegong", 3460], ["Wrasse", "img", "Humphead Wrasse", 2472]];const N=P.map(x=>x[0]);const D=P.map(x=>x[1]);
 const M=[["Original", "#8a5a2b"], ["Gold", "#e0a800"], ["Diamond", "#4aa8ff"], ["Radioactive", "#2fd12f"], ["Red", "#e53030"], ["Rainbow", "conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)"]];
 const nice=s=>s.replace(/([a-z])([A-Z])/g,"$1 $2");
-let ai=N.indexOf("MagmaWhale");if(ai<0)ai=0;let mi=0,front="a";
+let ai=N.indexOf("Thresher");if(ai<0)ai=0;let mi=0,front="a";
 const rt=document.getElementById("rtrack"),mu=document.getElementById("muts");
 N.forEach((n,i)=>{const b=document.createElement("button");b.className="rt";b.title=P[i][2]||nice(n);b.innerHTML=`<img data-src="${D[i]}/t/${n}.webp" alt="">`;b.onclick=()=>go(i);rt.appendChild(b)});
 M.forEach(([m,c],i)=>{const b=document.createElement("button");b.className="chip";b.innerHTML=`<i style="background:${c}"></i>${m}`;b.onclick=()=>{mi=i;show()};mu.appendChild(b)});

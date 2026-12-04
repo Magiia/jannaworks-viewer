@@ -59,7 +59,7 @@ if(new URLSearchParams(location.search).has("embed"))document.body.classList.add
 const P=[["Mammoth", "img", "Mammoth", 4365], ["Budgie", "img", "Budgie", 1780], ["BlueJay", "img", "Blue Jay", 2306], ["Sheep", "img", "Sheep", 4791], ["Pig", "img", "Pig", 3434], ["Mandrill", "img", "Mandrill", 3720], ["Orangutan", "img", "Orangutan", 5408], ["WhiteRooster", "img", "White Rooster", 4188], ["Deer", "img", "Deer", 4092], ["Bear", "img", "Bear", 4521], ["Bighorn", "img", "Bighorn", 3140], ["DragonRed", "img", "Red Dragon", 5224], ["Leopard", "img", "Leopard", 2204], ["Pug", "img", "Pug", 4392], ["Raccoon", "img", "Raccoon", 2306]];const N=P.map(x=>x[0]);const D=P.map(x=>x[1]);
 const M=[["Original", "#8a5a2b"], ["Gold", "#e0a800"], ["Diamond", "#4aa8ff"], ["Radioactive", "#2fd12f"], ["Red", "#e53030"], ["Rainbow", "conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)"]];
 const nice=s=>s.replace(/([a-z])([A-Z])/g,"$1 $2");
-let ai=N.indexOf("Mammoth");if(ai<0)ai=0;let mi=0,front="a";
+let ai=N.indexOf("Raccoon");if(ai<0)ai=0;let mi=0,front="a";
 const rt=document.getElementById("rtrack"),mu=document.getElementById("muts");
 N.forEach((n,i)=>{const b=document.createElement("button");b.className="rt";b.title=P[i][2]||nice(n);b.innerHTML=`<img data-src="${D[i]}/t/${n}.webp" alt="">`;b.onclick=()=>go(i);rt.appendChild(b)});
 M.forEach(([m,c],i)=>{const b=document.createElement("button");b.className="chip";b.innerHTML=`<i style="background:${c}"></i>${m}`;b.onclick=()=>{mi=i;show()};mu.appendChild(b)});
