@@ -77,7 +77,7 @@ function show(dir){
   B.onload=swap;B.onerror=()=>{if(my===show.req)setTimeout(()=>{if(my===show.req)B.src=src+"?r="+Date.now()},400)};
   if(B.getAttribute("src")===src&&B.complete&&B.naturalWidth)swap();else B.src=src;
  }else{A.classList.remove("out");A.style.transform="none";B.classList.add("out")}
- document.getElementById("name").textContent=P[ai][2]||nice(N[ai]);document.getElementById("tris").textContent=P[ai][3]?P[ai][3].toLocaleString("en-US")+" triangles":"";
+ document.getElementById("name").textContent=P[ai][2]||nice(N[ai]);document.getElementById("tris").textContent="";
  document.getElementById("count").textContent=`${ai+1} / ${N.length}`;
  [...rt.children].forEach((e,i)=>e.classList.toggle("on",i==ai));
  [...mu.children].forEach((e,i)=>e.classList.toggle("on",i==mi));
