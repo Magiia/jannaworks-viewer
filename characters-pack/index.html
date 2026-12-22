@@ -50,14 +50,14 @@ body.embed .stage{flex:1 1 auto;height:auto;min-height:200px}
  <div class="tris" id="tris"></div>
  <div class="stage" id="stage"><button class="nav prev" id="prev" aria-label="Previous">‹</button><img id="a"><img id="b" class="out"><button class="nav next" id="next" aria-label="Next">›</button></div>
  <div class="name" id="name"></div>
- <div class="muts" id="muts" style="display:none"></div>
- <div class="foot"><a class="buy" href="https://jannawork.com/b/characters-pack" target="_top">Get the pack · $49.99</a></div>
- <div class="hint">Swipe or use ← → to browse · 30 models</div>
+ <div class="muts" id="muts"></div>
+ <div class="foot"><a class="buy" href="https://payhip.com/b/characters-pack" target="_top">Get the pack · $49.99</a></div>
+ <div class="hint">Swipe or use ← → to browse · All models × 6 colours</div>
 </div></div>
 <script>
 if(new URLSearchParams(location.search).has("embed"))document.body.classList.add("embed");
-const P=[["Shopkeeper", "img", "Shopkeeper"], ["Fisherman", "img", "Fisherman"], ["Farmer", "img", "Farmer"], ["Blacksmith", "img", "Blacksmith"], ["Miner", "img", "Miner"], ["Chef", "img", "Chef"], ["Lumberjack", "img", "Lumberjack"], ["Builder", "img", "Builder"], ["Beekeeper", "img", "Beekeeper"], ["PetSeller", "img", "Pet Seller"], ["Scientist", "img", "Scientist"], ["Doctor", "img", "Doctor"], ["PoliceOfficer", "img", "Police Officer"], ["Firefighter", "img", "Firefighter"], ["Astronaut", "img", "Astronaut"], ["Explorer", "img", "Explorer"], ["Banker", "img", "Banker"], ["DJ", "img", "DJ"], ["RaceDriver", "img", "Race Driver"], ["GymTrainer", "img", "Gym Trainer"], ["King", "img", "King"], ["Knight", "img", "Knight"], ["Archer", "img", "Archer"], ["Wizard", "img", "Wizard"], ["Witch", "img", "Witch"], ["PirateCaptain", "img", "Pirate Captain"], ["Viking", "img", "Viking"], ["Samurai", "img", "Samurai"], ["Ninja", "img", "Ninja"], ["MysteryMerchant", "img", "Mystery Merchant"]];const N=P.map(x=>x[0]);const D=P.map(x=>x[1]);
-const M=[["Original", "#d62828"]];
+const P=[["Shopkeeper", "img2", "Shopkeeper"], ["Fisherman", "img2", "Fisherman"], ["Farmer", "img2", "Farmer"], ["Blacksmith", "img2", "Blacksmith"], ["Miner", "img2", "Miner"], ["Chef", "img2", "Chef"], ["Lumberjack", "img2", "Lumberjack"], ["Builder", "img2", "Builder"], ["Beekeeper", "img2", "Beekeeper"], ["PetSeller", "img2", "Pet Seller"], ["Scientist", "img2", "Scientist"], ["Doctor", "img2", "Doctor"], ["PoliceOfficer", "img2", "Police Officer"], ["Firefighter", "img2", "Firefighter"], ["Astronaut", "img2", "Astronaut"], ["Explorer", "img2", "Explorer"], ["Banker", "img2", "Banker"], ["DJ", "img2", "DJ"], ["RaceDriver", "img2", "Race Driver"], ["GymTrainer", "img2", "Gym Trainer"], ["King", "img2", "King"], ["Knight", "img2", "Knight"], ["Archer", "img2", "Archer"], ["Wizard", "img2", "Wizard"], ["Witch", "img2", "Witch"], ["PirateCaptain", "img2", "Pirate Captain"], ["Viking", "img2", "Viking"], ["Samurai", "img2", "Samurai"], ["Ninja", "img2", "Ninja"], ["MysteryMerchant", "img2", "Mystery Merchant"]];const N=P.map(x=>x[0]);const D=P.map(x=>x[1]);
+const M=[["Original", "#8a5a2b"], ["Gold", "#e0a800"], ["Diamond", "#4aa8ff"], ["Radioactive", "#2fd12f"], ["Red", "#e53030"], ["Rainbow", "conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)"]];
 const nice=s=>s.replace(/([a-z])([A-Z])/g,"$1 $2");
 let ai=N.indexOf("Knight");if(ai<0)ai=0;let mi=0,front="a";
 const rt=document.getElementById("rtrack"),mu=document.getElementById("muts");

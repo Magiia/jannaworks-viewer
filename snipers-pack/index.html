@@ -50,14 +50,14 @@ body.embed .stage{flex:1 1 auto;height:auto;min-height:200px}
  <div class="tris" id="tris"></div>
  <div class="stage" id="stage"><button class="nav prev" id="prev" aria-label="Previous">‹</button><img id="a"><img id="b" class="out"><button class="nav next" id="next" aria-label="Next">›</button></div>
  <div class="name" id="name"></div>
- <div class="muts" id="muts" style="display:none"></div>
- <div class="foot"><a class="buy" href="https://jannawork.com/b/snipers-pack" target="_top">Get the pack · $39</a></div>
- <div class="hint">Swipe or use ← → to browse · 35 models</div>
+ <div class="muts" id="muts"></div>
+ <div class="foot"><a class="buy" href="https://payhip.com/b/snipers-pack" target="_top">Get the pack · $39</a></div>
+ <div class="hint">Swipe or use ← → to browse · All models × 6 colours</div>
 </div></div>
 <script>
 if(new URLSearchParams(location.search).has("embed"))document.body.classList.add("embed");
-const P=[["Stub", "img", "Stub"], ["Cutout", "img", "Cutout"], ["Spring", "img", "Spring"], ["SidePipes", "img", "Side Pipes"], ["BoxLoader", "img", "Box Loader"], ["Stepped", "img", "Stepped"], ["SideScope", "img", "Side Scope"], ["Shield", "img", "Shield"], ["Elbow", "img", "Elbow"], ["Belt", "img", "Belt"], ["ClawStock", "img", "Claw Stock"], ["Gears", "img", "Gears"], ["Cage", "img", "Cage"], ["Hammerhead", "img", "Hammerhead"], ["Ridge", "img", "Ridge"], ["BigLoop", "img", "Big Loop"], ["TwinDeck", "img", "Twin Deck"], ["CrabArms", "img", "Crab Arms"], ["Petal", "img", "Petal"], ["GrandMaster", "img", "Grand Master"], ["Radiator", "img", "Radiator"], ["Truss", "img", "Truss"], ["Drum", "img", "Drum"], ["Twist", "img", "Twist"], ["Bipod", "img", "Bipod"], ["Revolver", "img", "Revolver"], ["Pistons", "img", "Pistons"], ["Hoops", "img", "Hoops"], ["Bellows", "img", "Bellows"], ["Arch", "img", "Arch"], ["Trumpet", "img", "Trumpet"], ["QuadBox", "img", "Quad Box"], ["Fork", "img", "Fork"], ["Periscope", "img", "Periscope"], ["Titan", "img", "Titan"]];const N=P.map(x=>x[0]);const D=P.map(x=>x[1]);
-const M=[["Original", "#d62828"]];
+const P=[["Stub", "img2", "Stub"], ["Cutout", "img2", "Cutout"], ["Spring", "img2", "Spring"], ["SidePipes", "img2", "Side Pipes"], ["BoxLoader", "img2", "Box Loader"], ["Stepped", "img2", "Stepped"], ["SideScope", "img2", "Side Scope"], ["Shield", "img2", "Shield"], ["Elbow", "img2", "Elbow"], ["Belt", "img2", "Belt"], ["ClawStock", "img2", "Claw Stock"], ["Gears", "img2", "Gears"], ["Cage", "img2", "Cage"], ["Hammerhead", "img2", "Hammerhead"], ["Ridge", "img2", "Ridge"], ["BigLoop", "img2", "Big Loop"], ["TwinDeck", "img2", "Twin Deck"], ["CrabArms", "img2", "Crab Arms"], ["Petal", "img2", "Petal"], ["GrandMaster", "img2", "Grand Master"], ["Radiator", "img2", "Radiator"], ["Truss", "img2", "Truss"], ["Drum", "img2", "Drum"], ["Twist", "img2", "Twist"], ["Bipod", "img2", "Bipod"], ["Revolver", "img2", "Revolver"], ["Pistons", "img2", "Pistons"], ["Hoops", "img2", "Hoops"], ["Bellows", "img2", "Bellows"], ["Arch", "img2", "Arch"], ["Trumpet", "img2", "Trumpet"], ["QuadBox", "img2", "Quad Box"], ["Fork", "img2", "Fork"], ["Periscope", "img2", "Periscope"], ["Titan", "img2", "Titan"]];const N=P.map(x=>x[0]);const D=P.map(x=>x[1]);
+const M=[["Original", "#8a5a2b"], ["Gold", "#e0a800"], ["Diamond", "#4aa8ff"], ["Radioactive", "#2fd12f"], ["Red", "#e53030"], ["Rainbow", "conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)"]];
 const nice=s=>s.replace(/([a-z])([A-Z])/g,"$1 $2");
 let ai=N.indexOf("GrandMaster");if(ai<0)ai=0;let mi=0,front="a";
 const rt=document.getElementById("rtrack"),mu=document.getElementById("muts");
